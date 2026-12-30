@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>客戶要我提供碳排放數據，小公司該怎麼做？｜碳溯</title>
+<meta name="description" content="先問清楚年度、範圍、格式和期限，再用電費單、加油單、瓦斯單算出基本排放量。附可複製的回信、完整計算範例和官方係數出處。">
+<link rel="canonical" href="https://uio96837.github.io/carboninventory-pages/carbon-data-request.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="客戶要我提供碳排放數據，小公司該怎麼做？">
+<meta property="og:description" content="可以直接改的回信、電費單要看哪裡、完整算一次，還有我踩過的坑。">
+<meta property="og:image" content="https://uio96837.github.io/carboninventory-pages/img/bill.jpg">
+<link rel="stylesheet" href="style.css?v=4">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"客戶要我提供碳排放數據，小公司該怎麼做？","inLanguage":"zh-Hant-TW","datePublished":"2026-12-30","image":"https://uio96837.github.io/carboninventory-pages/img/bill.jpg","author":{"@type":"Person","name":"Jay Tseng","url":"https://www.threads.net/@redyellow1232"}}
+</script>
+</head>
+<body>
+<header><div class="wrap"><b><a href="./">碳溯 Carbon Explorer</a></b><nav><a href="./">首頁</a><a href="en.html">English</a></nav></div></header>
+<main class="wrap"><article>
+<h1>客戶要我提供碳排放數據，<br>小公司該怎麼做？</h1>
+<p class="small">Jay Tseng｜在製造業做永續工作，也是碳溯 App 的作者｜2026 年 12 月 30 日</p>
+
+<p>客戶突然寄信來，要你提供公司的碳排放數據。信裡一堆「範疇一」「範疇二」，看完只想關掉信箱。</p>
+<p>先別急著找顧問。如果客戶只要基本數字，你手上的電費單、加油單和瓦斯單就能算出一大部分。做法是三步：</p>
+<ol>
+<li>回信問清楚客戶要什麼</li>
+<li>從單據找出用量</li>
+<li>用量乘上排放係數</li>
+</ol>
+
+<h2 class="step"><span>1</span>先回信問清楚</h2>
+<p>還沒問就開始算，很可能整份重來。這封信可以直接拿去改：</p>
+<div class="box">
+<p>您好，已收到貴公司的碳排放資料需求。整理之前，想先確認幾件事：</p>
+<p>1. 需要哪一年的資料？<br>2. 範疇一、二就好，還是也要範疇三？<br>3. 要全公司的排放量，還是只要跟貴公司訂單有關的？<br>4. 有指定的表格或計算標準嗎？<br>5. 需要第三方查證嗎？什麼時候要交？</p>
+<p>確認後我們就開始整理，謝謝。</p>
+</div>
+<p>看不懂範疇沒關係，先這樣記：</p>
+<ul>
+<li><b>範疇一</b>：自己燒的油和瓦斯、漏掉的冷媒</li>
+<li><b>範疇二</b>：買來的電</li>
+<li><b>範疇三</b>：其他的，像採購、運輸、員工通勤</li>
+</ul>
+<p>如果客戶要第三方查證，或是要單一產品的碳足跡，就直接找專業的人。</p>
+
+<h2 class="step"><span>2</span>從單據找出用量</h2>
+<p>不用看金額，看用了多少。電費單看這兩個地方：</p>
+<figure><img src="img/bill.jpg" width="1500" height="1150" alt="模擬電費單：標示計費期間與計費度數，應繳總金額用不到"><figcaption>① 計費期間　② 計費度數（這張是模擬單據）</figcaption></figure>
+<p>加油單看公升，天然氣看度數，桶裝瓦斯看公斤。冷氣和冰箱有補冷媒的話，也把維修紀錄找出來。</p>
+
+<h2 class="step"><span>3</span>用量乘上係數</h2>
+<p>電最簡單。假設一家公司 2025 年用了 36,000 度：</p>
+<div class="box"><p><b>36,000 度 × 0.466 ＝ 16,776 公斤</b><br>大約 16.8 公噸的碳排放</p></div>
+<p>0.466 是政府公布的 2025 年「產業」用電係數。旁邊還有住宅用的 0.471，別抄錯。<a href="#source">[1]</a></p>
+<p>再加上汽油和瓦斯，這家公司一年的結果是：</p>
+<div class="scroll"><table>
+<tr><th>項目</th><th class="n">全年用量</th><th class="n">碳排放（公噸）</th></tr>
+<tr><td>電</td><td class="n">36,000 度</td><td class="n">16.78</td></tr>
+<tr><td>公務車汽油</td><td class="n">1,200 公升</td><td class="n">2.70</td></tr>
+<tr><td>桶裝瓦斯</td><td class="n">240 公斤</td><td class="n">0.70</td></tr>
+<tr><th>合計</th><td></td><th class="n">20.18</th></tr>
+</table></div>
+<p class="small">公司和用量是我編的，係數是真的。單位是二氧化碳當量（CO2e）。</p>
+<details>
+<summary>想自己核對？點開看汽油和瓦斯的算式</summary>
+<p>油和瓦斯要先換成熱量（TJ），再分別乘上三種氣體的係數。</p>
+<p><b>汽油 1,200 公升</b><br>每公升 7,586 kcal，合計 0.038113 TJ</p>
+<ul>
+<li>CO2：0.038113 × 69,300 ＝ 2,641.25</li>
+<li>CH4：0.038113 × 3.8 × 28 ＝ 4.06</li>
+<li>N2O：0.038113 × 5.7 × 265 ＝ 57.57</li>
+</ul>
+<p>合計 2,702.88 公斤。用的是「1995 年後低里程輕型車」的係數，車種不同會有差。<a href="#source">[2][3]</a></p>
+<p><b>桶裝瓦斯 240 公斤</b><br>每公斤 10,972 kcal，合計 0.011025 TJ</p>
+<ul>
+<li>CO2：0.011025 × 63,100 ＝ 695.68</li>
+<li>CH4：0.011025 × 1 × 28 ＝ 0.31</li>
+<li>N2O：0.011025 × 0.1 × 265 ＝ 0.29</li>
+</ul>
+<p>合計 696.28 公斤。<a href="#source">[2][3]</a></p>
+<p>換算用 1 kcal ＝ 4.1868 kJ。28 和 265 出自環境部公告附表四。各項分別四捨五入，加總可能差 0.01。</p>
+</details>
+
+<h2>我踩過的 5 個坑</h2>
+<ol class="pits">
+<li><h3>排放量突然變成 100 倍</h3>
+<p>有一次整理資料，某個項目直接多了 100 倍。我第一個想法：蛤？第二個想法：蛤，有買那麼多嗎？查了一圈，原來是 Excel 公式拉錯。</p>
+<p>算完先跟去年比，覺得「怎麼這麼多」就回頭查。</p></li>
+<li><h3>逗號和句點是反過來的</h3>
+<p>越南的單據會把 25,380.5 寫成 25.380,5。貼進 Excel 之後公式跑不動，只能一筆一筆改。</p>
+<p>有海外單據，先看清楚數字格式。</p></li>
+<li><h3>柴油全部加在一起</h3>
+<p>發電機和貨車都加柴油，但係數不一樣。混在一起記，之後就準備重算。<a href="#source">[2]</a></p>
+<p>一開始就按設備分開記。</p></li>
+<li><h3>說是綠電，但拿不出憑證</h3>
+<p>沒有憑證，合約也沒寫環境權益歸誰，我就當一般的電來算，不會填 0。</p>
+<p>先跟對方要文件，再決定怎麼算。</p></li>
+<li><h3>AI 把戶數當成度數</h3>
+<p>我拿自己家的電費單給 AI 讀。明明是 478 度，它跟我說 500。原來它把「分攤戶數 22」也加進去了。</p>
+<p>用 AI 可以，但一定要拿原單對一次。</p></li>
+</ol>
+
+<h2>要用什麼算？</h2>
+<ul>
+<li><b>單據只有幾張</b>：Excel 就好，真的。</li>
+<li><b>只想知道大概</b>：經濟部有免費的碳估算工具，可以從<a href="https://www.go-moea.tw/">2050 淨零排放網</a>找。</li>
+<li><b>據點多，或要查證</b>：找顧問。</li>
+<li><b>想自己算，又不想查係數</b>：可以用我做的<a href="./">碳溯</a>，每一筆都看得到算式和出處。</li>
+</ul>
+
+<h2>交出去之前</h2>
+<p>在檔案裡寫清楚：</p>
+<ul>
+<li>算的是哪一年、哪些據點</li>
+<li>哪些東西沒算到</li>
+<li>係數的來源和年度</li>
+<li>這是自行估算，沒有經過第三方查證</li>
+</ul>
+<p>不要因為用了某個工具，就寫「符合 ISO 14064」。</p>
+
+<h2>其他問題</h2>
+<h3>小公司一定要做碳盤查嗎？</h3>
+<p>法規有沒有要求，要看環境部公告的對象。不在名單裡，客戶還是可能把它列成合作條件。</p>
+<h3>單據不見了怎麼辦？</h3>
+<p>先跟電力公司、瓦斯公司或加油卡公司調紀錄。真的調不到再估算，並寫明是怎麼估的。</p>
+<h3>2026 年的電要用哪個係數？</h3>
+<p>我寫這篇時還沒公告。客戶在催的話，先用 2025 年的並註明年度，之後再更新。</p>
+
+<h2>你也正在弄這個嗎？</h2>
+<p>我正在做網頁版：上傳單據、核對數字，就能產出報告。還沒公開，想先跟真的被客戶要過數據的小公司聊聊。</p>
+<p>寫信到 <a href="mailto:jaytseng975920705@gmail.com">jaytseng975920705@gmail.com</a>，跟我說你卡在哪裡就好。先不要寄單據或公司機密給我。</p>
+
+<h2 id="source">資料出處</h2>
+<ol class="small">
+<li>2025 年（114 年度）電力排碳係數：經濟部能源署，2026 年 6 月 2 日公布。<a href="https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&amp;menu_id=40&amp;news_id=122891">經濟部新聞稿</a>、<a href="https://technews.tw/2026/06/02/taiwan-carbon-emission-level/">科技新報報導</a></li>
+<li>燃料排放係數與全球暖化潛勢：環境部《<a href="https://ghgregistry.moenv.gov.tw/upload/Tools/%E5%85%AC%E5%91%8A%E6%BA%AB%E5%AE%A4%E6%B0%A3%E9%AB%94%E6%8E%92%E6%94%BE%E4%BF%82%E6%95%B8.pdf">溫室氣體排放係數</a>》，2024 年 2 月 5 日公告</li>
+<li>2025 年（114 年度）車用汽油與液化石油氣熱值：環境部，2026 年 2 月 10 日公告，見<a href="https://ghgregistry.moenv.gov.tw/">事業溫室氣體排放量資訊平台</a></li>
+</ol>
+</article></main>
+<footer><div class="wrap">
+<p>本文為個人經驗與公開資料整理，不代表任何政府機關或公司，也不是法律或查證意見。</p>
+<p><a href="./">碳溯首頁</a>　<a href="privacy.html">隱私權政策</a></p>
+</div></footer>
+</body>
+</html>
