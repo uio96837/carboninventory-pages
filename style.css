@@ -41,3 +41,6 @@ h2.step span{color:var(--accent);margin-right:12px}
 .pits li:before{content:counter(p);position:absolute;left:0;top:0;font-size:18px;font-weight:700;color:var(--accent)}
 .pits h3{margin:0 0 4px}
 .pits p{margin-bottom:4px}
+.demo video{display:block;width:100%;height:auto;border-radius:12px;background:#1B5441}
+.demo .tall{display:none}
+@media (max-width:560px){.demo .wide{display:none}.demo .tall{display:block;max-width:300px;margin:0 auto}.demo figcaption{text-align:center}}
