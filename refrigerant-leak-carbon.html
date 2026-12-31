@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>冷氣的冷媒要不要算碳排放？沒有維修紀錄怎麼辦？｜碳溯</title>
+<meta name="description" content="要算，冷媒外洩屬於範疇一。有補充就用補充公斤數乘 GWP，沒有紀錄就用銘牌上的填充量乘年逸散率。附 R-32、R-410A、R-134a 數值與算式。">
+<link rel="canonical" href="https://uio96837.github.io/carboninventory-pages/refrigerant-leak-carbon.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://uio96837.github.io/carboninventory-pages/refrigerant-leak-carbon.html">
+<meta property="og:title" content="冷氣的冷媒要不要算碳排放？沒有維修紀錄怎麼辦？">
+<meta property="og:description" content="補 2 公斤冷媒，大約等於用掉 8,000 多度電。兩種算法都寫給你。">
+<meta property="og:image" content="https://uio96837.github.io/carboninventory-pages/img/share-zh.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css?v=5">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"冷氣的冷媒要不要算碳排放？沒有維修紀錄怎麼辦？","inLanguage":"zh-Hant-TW","datePublished":"2026-12-31","image":"https://uio96837.github.io/carboninventory-pages/img/share-zh.jpg","author":{"@type":"Person","name":"Jay Tseng","url":"https://www.threads.net/@redyellow1232"}}
+</script>
+</head>
+<body>
+<header><div class="wrap"><b><a href="./">碳溯 Carbon Explorer</a></b><nav><a href="./">首頁</a><a href="en.html">English</a></nav></div></header>
+<main class="wrap"><article>
+<h1>冷氣的冷媒要不要算？<br>沒有維修紀錄怎麼辦？</h1>
+<p class="small">Jay Tseng｜在製造業做永續工作，也是碳溯 App 的作者｜2026 年 12 月 31 日</p>
+
+<p>算公司的碳排放，大家都記得電費單和加油單，冷氣的冷媒卻很容易漏掉。</p>
+<p>冷媒本身就是很強的溫室氣體，漏到空氣裡就要算，屬於範疇一。量看起來不多，換算出來卻很驚人：</p>
+<div class="box"><p>補 2 公斤 R-410A 冷媒：<br><b>2 × 1,923.5 ＝ 3,847 公斤</b></p>
+<p>大約等於用掉 8,300 度電（冷媒用 AR5、電用 2025 年係數）。</p></div>
+<p>算法有兩種，看你手上有什麼。</p>
+
+<h2 class="step"><span>1</span>有維修紀錄：看補了幾公斤</h2>
+<div class="box"><p><b>補充的公斤數 × 冷媒的 GWP ＝ 碳排放量</b></p></div>
+<p>補了多少，就當作漏了多少。找維修單上的冷媒種類和重量，沒寫重量的話，打電話問冷氣行。</p>
+<p>GWP 是「這種氣體比二氧化碳強幾倍」。常見的有這些：<a href="#source">[1][2][4]</a></p>
+<div class="scroll"><table>
+<tr><th>冷媒</th><th class="n">AR5</th><th class="n">AR6</th><th>常見的地方</th></tr>
+<tr><td>R-32</td><td class="n">677</td><td class="n">771</td><td>比較新的冷氣</td></tr>
+<tr><td>R-410A</td><td class="n">1,923.5</td><td class="n">2,255.5</td><td>前幾年的冷氣</td></tr>
+<tr><td>R-134a</td><td class="n">1,300</td><td class="n">1,530</td><td>汽車冷氣、冰箱、飲水機</td></tr>
+</table></div>
+<p>AR5 和 AR6 是 IPCC 第五次和第六次評估報告，數字不一樣：</p>
+<ul>
+<li><b>要向環境部申報</b>：用 AR5，這是環境部公告的版本。<a href="#source">[1]</a></li>
+<li><b>給客戶或自己做盤查</b>：對方沒指定的話，建議用最新的 AR6。GHG Protocol 也是這樣建議。<a href="#source">[4]</a></li>
+</ul>
+<p>這篇的例子都用 AR5，要換成 AR6 就把數字換掉，算法一樣。</p>
+<p class="small">R-410A 是 R-32 和 R-125 各一半混成的。AR5：677 × 50% ＋ 3,170 × 50% ＝ 1,923.5。AR6：771 × 50% ＋ 3,740 × 50% ＝ 2,255.5。</p>
+
+<h2 class="step"><span>2</span>沒有紀錄：看機器上的銘牌</h2>
+<p>沒補過冷媒，不代表沒有漏。環境部手冊的做法是用原本的填充量，乘上一個年逸散率：<a href="#source">[3]</a></p>
+<div class="box"><p><b>原始填充量 × 年逸散率 × GWP ＝ 碳排放量</b></p></div>
+<p>填充量寫在室外機的銘牌上，會標冷媒種類和幾公斤。拍照留著，順便當佐證。</p>
+<div class="scroll"><table>
+<tr><th>設備</th><th class="n">官方範圍（每年）</th><th class="n">取中間值</th></tr>
+<tr><td>辦公室、住宅冷氣</td><td class="n">1～10%</td><td class="n">5.5%</td></tr>
+<tr><td>冰水主機</td><td class="n">2～15%</td><td class="n">8.5%</td></tr>
+<tr><td>車子的冷氣</td><td class="n">10～20%</td><td class="n">15%</td></tr>
+<tr><td>家用冰箱</td><td class="n">0.1～0.5%</td><td class="n">0.3%</td></tr>
+</table></div>
+<p>假設辦公室有 3 台 R-410A 冷氣，每台填充 1.5 公斤，全部 4.5 公斤：</p>
+<div class="box"><p>4.5 × 5.5% × 1,923.5 ＝ 476.07 公斤<br>大約 0.48 公噸</p></div>
+<p>同一台機器選一種方法就好，不要兩種都算再加起來。</p>
+
+<h2>R-410A 為什麼有人寫 2,088？</h2>
+<p>那是更早的第四次評估報告（AR4）。同一種冷媒，三個版本就有三個數字：2,088、1,923.5、2,255.5。</p>
+<p>我自己以前在 Threads 上舉例，寫的也是 2,088。後來做 App 核對係數才發現，網路上很多表格沒寫是哪一版，抄過來就混在一起了。</p>
+<p>整份報告從頭到尾用同一版，並寫清楚是哪一版，就不會亂。</p>
+
+<h2>舊冷氣的 R-22 要算嗎？</h2>
+<p>看你要交給誰。向環境部申報不用算，照新版 ISO 14064-1 做就要算。</p>
+<p>這題比較繞，我另外寫了一篇：<a href="refrigerant-r22.html">舊冷氣的 R-22 要算碳排放嗎？</a></p>
+
+<h2>其他問題</h2>
+<h3>今年剛買的新冷氣要算嗎？</h3>
+<p>要。環境部手冊建議當年新買的要算，當年報廢的可以不列入。<a href="#source">[3]</a></p>
+<h3>辦公室是租的，冷氣是房東的</h3>
+<p>先看是誰在管、誰在修。中央空調通常由大樓管理，可以先問管委會有沒有資料。拿不到就寫明沒有算進去。</p>
+<h3>冰箱和飲水機也要嗎？</h3>
+<p>嚴格來說要，但量很小。一台家用冰箱如果裝 0.1 公斤 R-134a，一年大約 0.39 公斤。先把冷氣和冰水主機算好，再回頭補這些。</p>
+<h3>資料真的湊不齊，可以先不算嗎？</h3>
+<p>可以先放著，但要在報告裡寫「冷媒還沒算進去」和原因。沒寫，看的人會以為你漏掉了。</p>
+
+<h2>還有其他東西要算？</h2>
+<p>客戶來要整年的數據，可以看這篇：<a href="carbon-data-request.html">客戶要我提供碳排放數據，小公司該怎麼做？</a>電、油、瓦斯都有完整算一次的例子。</p>
+<ul>
+<li><a href="electricity-bill-carbon.html">電費單怎麼換算成碳排放？</a></li>
+<li><a href="fuel-receipt-carbon.html">公司車加油的碳排放怎麼算？</a></li>
+</ul>
+<p>不想自己查係數，可以用我做的<a href="./">碳溯</a>，每一筆都看得到算式和出處。單據只有幾張的話，Excel 就夠了。</p>
+
+<h2 id="source">資料出處</h2>
+<ol class="small">
+<li>環境部《<a href="https://ghgregistry.moenv.gov.tw/upload/Tools/%E5%85%AC%E5%91%8A%E6%BA%AB%E5%AE%A4%E6%B0%A3%E9%AB%94%E6%8E%92%E6%94%BE%E4%BF%82%E6%95%B8.pdf">溫室氣體排放係數</a>》，2024 年 2 月 5 日公告，附表三與附表四</li>
+<li>環境部《<a href="https://ghgregistry.moenv.gov.tw/upload/Tools/%E6%BA%AB%E5%AE%A4%E6%B0%A3%E9%AB%94%E6%8E%92%E6%94%BE%E9%87%8F%E7%9B%A4%E6%9F%A5%E4%BD%9C%E6%A5%AD%E6%8C%87%E5%BC%95113%E5%B9%B4%E7%89%88.pdf">溫室氣體排放量盤查作業指引</a>》113 年版，附錄一（混合冷媒的算法範例）</li>
+<li>環境部《<a href="https://ghgregistry.moenv.gov.tw/upload/Tools/DI/114%E5%B9%B46%E6%9C%88%E7%92%B0%E5%A2%83%E9%83%A8%E6%A0%B8%E5%AE%9A%E6%94%BF%E5%BA%9C%E6%A9%9F%E9%97%9C%E6%BA%AB%E5%AE%A4%E6%B0%A3%E9%AB%94%E7%9B%A4%E6%9F%A5%E4%BD%9C%E6%A5%AD%E6%89%8B%E5%86%8A.pdf">政府機關溫室氣體盤查作業手冊</a>》，2025 年 6 月。這本是寫給政府機關的，但算法說明很清楚，小公司也能參考（第 6 頁與附錄二，第 42～47 頁）</li>
+<li>GHG Protocol《<a href="https://ghgprotocol.org/sites/default/files/2024-08/Global-Warming-Potential-Values%20(August%202024).pdf">IPCC Global Warming Potential Values</a>》，2024 年 8 月，列出 AR4、AR5、AR6 數值</li>
+</ol>
+</article></main>
+<footer><div class="wrap">
+<p>本文為個人經驗與公開資料整理，不代表任何政府機關或公司，也不是法律或查證意見。</p>
+<p><a href="./">碳溯首頁</a>　<a href="privacy.html">隱私權政策</a></p>
+</div></footer>
+</body>
+</html>

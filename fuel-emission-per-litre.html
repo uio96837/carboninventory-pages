@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>汽油一公升排多少碳？為什麼官方不直接給每公升的係數？｜碳溯</title>
+<meta name="description" content="2025 年汽油每公升約 2.25 公斤、柴油約 2.72 公斤 CO2e。官方公布的是每單位熱量的係數，要用當年度熱值換算。附完整算式，以及網路上數字不同的原因。">
+<link rel="canonical" href="https://uio96837.github.io/carboninventory-pages/fuel-emission-per-litre.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://uio96837.github.io/carboninventory-pages/fuel-emission-per-litre.html">
+<meta property="og:title" content="汽油一公升排多少碳？為什麼官方不直接給每公升的係數？">
+<meta property="og:description" content="汽油大約 2.25 公斤，柴油大約 2.72 公斤。數字怎麼來的，換算一次給你看。">
+<meta property="og:image" content="https://uio96837.github.io/carboninventory-pages/img/share-zh.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css?v=5">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"汽油一公升排多少碳？為什麼官方不直接給每公升的係數？","inLanguage":"zh-Hant-TW","datePublished":"2026-12-31","image":"https://uio96837.github.io/carboninventory-pages/img/share-zh.jpg","author":{"@type":"Person","name":"Jay Tseng","url":"https://www.threads.net/@redyellow1232"}}
+</script>
+</head>
+<body>
+<header><div class="wrap"><b><a href="./">碳溯 Carbon Explorer</a></b><nav><a href="./">首頁</a><a href="en.html">English</a></nav></div></header>
+<main class="wrap"><article>
+<h1>汽油一公升排多少碳？<br>為什麼官方不直接給？</h1>
+<p class="small">Jay Tseng｜在製造業做永續工作，也是碳溯 App 的作者｜2026 年 12 月 31 日</p>
+
+<p>上一篇講<a href="fuel-receipt-carbon.html">公司車加油的碳排放怎麼算</a>，用了這兩個數字：</p>
+<div class="box"><p><b>2025 年，汽油一公升大約 2.25 公斤，柴油大約 2.72 公斤</b></p></div>
+<p>但你去翻環境部的係數表，會找不到它們。表上寫的是「每 TJ 排多少公斤」，TJ 是熱量的單位。</p>
+<p>我當初也想，直接給一個每公升的係數不就好了？後來才知道，同樣是一公升，排出來的不一定一樣。</p>
+
+<h2>一公升的油，差在哪裡？</h2>
+<ul>
+<li><b>油的品質不同</b>：每批油的含碳量和熱值會有差，所以環境部每年會公布新的熱值。2024 年的汽油是每公升 7,609 kcal，2025 年是 7,586。<a href="#source">[2][3]</a></li>
+<li><b>燒的設備不同</b>：同樣的柴油，在貨車和發電機裡燃燒的狀況不一樣，產生的甲烷和氧化亞氮也不同。</li>
+</ul>
+<p>所以官方給的是「每單位熱量排多少」，再用當年度的熱值換算成公升。</p>
+
+<h2>換算一次給你看</h2>
+<p>環境部的係數是這樣，單位是每 TJ 排幾公斤：<a href="#source">[1]</a></p>
+<div class="scroll"><table>
+<tr><th>燃料</th><th class="n">二氧化碳</th><th class="n">甲烷</th><th class="n">氧化亞氮</th></tr>
+<tr><td>汽油車</td><td class="n">69,300</td><td class="n">3.8</td><td class="n">5.7</td></tr>
+<tr><td>柴油車</td><td class="n">74,100</td><td class="n">3.9</td><td class="n">3.9</td></tr>
+<tr><td>柴油發電機</td><td class="n">74,100</td><td class="n">3</td><td class="n">0.6</td></tr>
+</table></div>
+<p>以汽油一公升為例：</p>
+<div class="box">
+<p><b>先換成熱量</b><br>7,586 kcal × 4.1868 ÷ 10 億 ＝ 0.00003176 TJ</p>
+<p><b>再乘上三種氣體的係數</b><br>二氧化碳：0.00003176 × 69,300 ＝ 2.201<br>甲烷：0.00003176 × 3.8 × 28 ＝ 0.003<br>氧化亞氮：0.00003176 × 5.7 × 265 ＝ 0.048</p>
+<p>加起來 <b>2.252 公斤</b></p>
+</div>
+<p>28 和 265 是甲烷和氧化亞氮的全球暖化潛勢，意思是它們比二氧化碳強幾倍。這裡用環境部公告的 AR5 版本。</p>
+<p>柴油也是一樣的算法，每公升熱值是 8,636 kcal。貨車算出來是 2.72，發電機是 2.69。差一點點，但分類不同，還是要分開記。</p>
+
+<h2>為什麼網路上的數字跟這裡不一樣？</h2>
+<p>你可能會看到汽油每公升 2.29。那是用「氧化觸媒」車型的係數，環境部手冊的範例就是選這個車型。<a href="#source">[1][3]</a>我用的是「1995 年後低里程輕型車」，比較接近現在的小客車。</p>
+<p>如果用的是 2024 年的熱值，算出來會是 2.26。</p>
+<p>這些差距都不到 2%。選一個合理的，寫清楚用哪個車型、哪一年的熱值，之後每年照同一種方法做。</p>
+
+<h2>還有其他東西要算？</h2>
+<p>客戶來要整年的數據，可以看這篇：<a href="carbon-data-request.html">客戶要我提供碳排放數據，小公司該怎麼做？</a>電、油、瓦斯都有完整算一次的例子。</p>
+<ul>
+<li><a href="electricity-bill-carbon.html">電費單怎麼換算成碳排放？</a></li>
+<li><a href="refrigerant-leak-carbon.html">冷氣的冷媒要不要算？沒有維修紀錄怎麼辦？</a></li>
+</ul>
+<p>不想自己查係數，可以用我做的<a href="./">碳溯</a>，每一筆都看得到算式和出處。單據只有幾張的話，Excel 就夠了。</p>
+
+<h2 id="source">資料出處</h2>
+<ol class="small">
+<li>環境部《<a href="https://ghgregistry.moenv.gov.tw/upload/Tools/%E5%85%AC%E5%91%8A%E6%BA%AB%E5%AE%A4%E6%B0%A3%E9%AB%94%E6%8E%92%E6%94%BE%E4%BF%82%E6%95%B8.pdf">溫室氣體排放係數</a>》，2024 年 2 月 5 日公告，附表一與附表四</li>
+<li>2025 年（114 年度）車用汽油與柴油熱值：環境部，2026 年 2 月 10 日公告，見<a href="https://ghgregistry.moenv.gov.tw/">事業溫室氣體排放量資訊平台</a></li>
+<li>環境部《<a href="https://ghgregistry.moenv.gov.tw/upload/Tools/DI/114%E5%B9%B46%E6%9C%88%E7%92%B0%E5%A2%83%E9%83%A8%E6%A0%B8%E5%AE%9A%E6%94%BF%E5%BA%9C%E6%A9%9F%E9%97%9C%E6%BA%AB%E5%AE%A4%E6%B0%A3%E9%AB%94%E7%9B%A4%E6%9F%A5%E4%BD%9C%E6%A5%AD%E6%89%8B%E5%86%8A.pdf">政府機關溫室氣體盤查作業手冊</a>》，2025 年 6 月。這本是寫給政府機關的，但算法說明很清楚，小公司也能參考（2024 年熱值與公務車範例見第 30～31 頁）</li>
+</ol>
+</article></main>
+<footer><div class="wrap">
+<p>本文為個人經驗與公開資料整理，不代表任何政府機關或公司，也不是法律或查證意見。</p>
+<p><a href="./">碳溯首頁</a>　<a href="privacy.html">隱私權政策</a></p>
+</div></footer>
+</body>
+</html>

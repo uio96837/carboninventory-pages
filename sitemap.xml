@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://uio96837.github.io/carboninventory-pages/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://uio96837.github.io/carboninventory-pages/carbon-data-request.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://uio96837.github.io/carboninventory-pages/en.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://uio96837.github.io/carboninventory-pages/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://uio96837.github.io/carboninventory-pages/carbon-data-request.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://uio96837.github.io/carboninventory-pages/en.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://uio96837.github.io/carboninventory-pages/electricity-bill-carbon.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://uio96837.github.io/carboninventory-pages/fuel-receipt-carbon.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://uio96837.github.io/carboninventory-pages/fuel-emission-per-litre.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://uio96837.github.io/carboninventory-pages/refrigerant-leak-carbon.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://uio96837.github.io/carboninventory-pages/refrigerant-r22.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://uio96837.github.io/carboninventory-pages/carbon-inventory-vs-footprint.html</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>
