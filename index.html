@@ -16,7 +16,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="600">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"碳溯 Carbon Explorer","applicationCategory":"BusinessApplication","operatingSystem":"Android, iOS","url":"https://uio96837.github.io/carboninventory-pages/","description":"離線的溫室氣體盤查工具：輸入活動數據，自動套用官方排放係數，算出範疇一、二、三排放量並列出係數出處。","author":{"@type":"Person","name":"Jay Tseng"},"offers":{"@type":"Offer","price":"0","priceCurrency":"TWD"}}
 </script>
@@ -26,13 +26,16 @@
 </head>
 <body>
 <header><div class="wrap"><b><a href="./">碳溯 Carbon Explorer</a></b><nav><a href="carbon-data-request.html">客戶要碳排數據？</a><a href="en.html">English</a></nav></div></header>
-<main class="wrap">
+<main>
+<div class="hero"><div class="wrap">
 <h1>算公司的碳排放，<br>每個數字都查得到出處</h1>
 <p class="lede">碳溯是一款離線的溫室氣體盤查（碳盤查）工具。輸入電費單、加油單上的用量，它會自動套用官方排放係數，算出範疇一、二、三的排放量，並列出算式和係數出處。</p>
 <div class="actions">
 <a class="btn" href="https://play.google.com/store/apps/details?id=com.jaytseng.carbonexplorer">Android 下載</a>
 <a class="btn" href="https://apps.apple.com/tw/app/id6825233485">iPhone 下載</a>
 </div>
+</div></div>
+<div class="wrap">
 <figure class="demo">
 <video class="wide" controls playsinline preload="none" width="1920" height="1080" poster="img/demo-wide.jpg" src="video/demo-wide.mp4" aria-label="碳溯 App 示範影片：從一張電費單算出排放量，查看係數來源與算式，再匯出 Excel"></video>
 <video class="tall" controls playsinline preload="none" width="1080" height="1920" poster="img/demo-tall.jpg" src="video/demo-tall.mp4" aria-label="碳溯 App 示範影片：從一張電費單算出排放量，查看係數來源與算式，再匯出 Excel"></video>
@@ -48,7 +51,7 @@
 <div class="box"><p><b>客戶突然要你交碳排放數據？</b><br>先看這篇：<a href="carbon-data-request.html">客戶要我提供碳排放數據，小公司該怎麼做？</a></p></div>
 
 <h2>一步一步算</h2>
-<ul>
+<ul class="cards">
 <li><a href="electricity-bill-carbon.html">電費單怎麼換算成碳排放？</a></li>
 <li><a href="fuel-receipt-carbon.html">公司車加油的碳排放怎麼算？</a></li>
 <li><a href="fuel-emission-per-litre.html">汽油一公升排多少碳？為什麼官方不直接給每公升的係數？</a></li>
@@ -58,7 +61,7 @@
 </ul>
 
 <h2>適合誰</h2>
-<ul>
+<ul class="panel">
 <li>被客戶或供應鏈要求提供碳排數字的中小企業</li>
 <li>想先算一版底稿，再找顧問的公司</li>
 <li>做初步估算的永續顧問</li>
@@ -66,7 +69,7 @@
 </ul>
 
 <h2>可以算什麼</h2>
-<ul>
+<ul class="panel">
 <li><b>範疇一（直接排放）</b>：鍋爐與瓦斯、公務車用油、冷媒等逸散、製程排放</li>
 <li><b>範疇二（能源間接排放）</b>：外購電力</li>
 <li><b>範疇三（其他間接排放）</b>：GHG Protocol 15 類中的 8 類，包含採購、資本財、燃料與能源上游、上下游運輸、廢棄物、差旅與通勤</li>
@@ -88,6 +91,7 @@
 <h2>誰做的</h2>
 <p>我是 Jay Tseng，在製造業做永續工作。碳溯是我自己開發的個人作品。我接手過一堆難懂的盤查 Excel，也被查證老師問倒過，所以想做一個能說清楚「這個數字哪來的」的工具。</p>
 <p>有問題或建議，歡迎寫信到 <a href="mailto:jaytseng975920705@gmail.com">jaytseng975920705@gmail.com</a>，或到 <a href="https://www.threads.net/@redyellow1232">Threads</a> 找我。</p>
+</div>
 </main>
 <footer><div class="wrap">
 <p>碳溯是獨立開發者作品，不是政府機關開發、授權或代言的工具，也不構成官方認證或法規遵循的保證。</p>
