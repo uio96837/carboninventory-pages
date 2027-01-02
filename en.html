@@ -86,7 +86,8 @@
     display:flex; flex-wrap:wrap; gap:0; border-top:1px solid var(--line); border-bottom:1px solid var(--line);
     margin-top:8px;
   }
-  .stat{ flex:1 1 140px; padding:16px 22px 16px 0; border-right:1px solid var(--line); }
+  .stat{ flex:1 1 140px; padding:16px 22px; border-right:1px solid var(--line); }
+  .stat:first-child{ padding-left:0; }
   .stat:last-child{ border-right:none; }
   .stat .n{ font-family:var(--font-mono); font-variant-numeric:tabular-nums; font-size:26px; color:var(--ink); display:block; }
   .stat .l{ font-size:12.5px; color:var(--ink-soft); }
@@ -132,7 +133,7 @@
     display:inline-block; font-family:var(--font-mono); font-size:10.5px; letter-spacing:0.04em; text-transform:uppercase;
     padding:2px 8px; border-radius:99px; background:var(--accent-soft); color:var(--on-soft); margin-bottom:8px;
   }
-  .scope-card .method.derived{ background:#FFDDB3; color:#2C1700; }
+  .scope-card .method.derived{ background:#CFE8DB; color:#0A1F16; }
   .scope-card p{ font-size:13.5px; color:var(--ink-soft); margin:0; }
   .scope-card.core{ box-shadow:inset 0 0 0 2px var(--accent-soft); }
 
@@ -174,7 +175,9 @@
     .hero{ padding:44px 0 40px; background-image:linear-gradient(rgb(20 61 51/.72),rgb(20 61 51/.5)), url(img/tea-1000.jpg); }
     .wrap{ padding-left:20px !important; padding-right:20px !important; }
     .status-chip{ display:none; }
-    .stat{ flex-basis:45%; }
+    .hero-stats{ flex-direction:column; }
+    .stat{ flex:none; display:grid; grid-template-columns:96px 1fr; align-items:center; gap:12px; padding:12px 0; border-right:none; }
+    .stat + .stat{ border-top:1px solid #FFFFFF59; }
     .ledger-row{ grid-template-columns:1fr auto; }
     .ledger-row .badge{ grid-column:1 / -1; justify-self:start; margin-top:4px; }
   }
@@ -206,7 +209,7 @@
     <p class="section-intro">Factor Management groups every coefficient by <em>where it came from</em>, not by which form uses it. Turn a database off and every picker in the app stops offering it — but activity records already calculated from it keep their original number, because disabling a source should never rewrite history.</p>
     <div class="ledger">
       <div class="ledger-row">
-        <div class="name">Taiwan MOENV gazette<span class="sub">環境部公告,現行 — 附表一至四,國家法定係數</span></div>
+        <div class="name">Taiwan MOENV gazette<span class="sub">環境部公告，現行 — 附表一至四，國家法定係數</span></div>
         <div class="badge on">on by default</div>
       </div>
       <div class="ledger-row">

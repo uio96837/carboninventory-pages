@@ -12,7 +12,7 @@
 <meta property="og:description" content="看哪個數字、用哪一年的係數、跨年度的帳單怎麼拆，一次算給你看。">
 <meta property="og:image" content="https://uio96837.github.io/carboninventory-pages/img/bill.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Article","headline":"電費單怎麼換算成碳排放？","inLanguage":"zh-Hant-TW","datePublished":"2026-12-31","image":"https://uio96837.github.io/carboninventory-pages/img/bill.jpg","author":{"@type":"Person","name":"Jay Tseng","url":"https://www.threads.net/@redyellow1232"}}
 </script>
@@ -38,11 +38,12 @@
 <p>每年發電的方式不一樣，係數也會變。算哪一年的用電，就用哪一年的：</p>
 <div class="scroll"><table>
 <tr><th>用電年度</th><th class="n">每度電（公斤 CO2e）</th><th>備註</th></tr>
-<tr><td>2025（114 年度）</td><td class="n">0.466</td><td>表燈營業、低壓、高壓、特高壓</td></tr>
-<tr><td>2025（114 年度）</td><td class="n">0.471</td><td>表燈非營業、包燈</td></tr>
-<tr><td>2024（113 年度）</td><td class="n">0.474</td><td>只有一個，不分用戶</td></tr>
-<tr><td>2023（112 年度）</td><td class="n">0.494</td><td>只有一個，不分用戶</td></tr>
+<tr><td>2025</td><td class="n">0.466</td><td>表燈營業、低壓、高壓、特高壓</td></tr>
+<tr><td>2025</td><td class="n">0.471</td><td>表燈非營業、包燈</td></tr>
+<tr><td>2024</td><td class="n">0.474</td><td>只有一個，不分用戶</td></tr>
+<tr><td>2023</td><td class="n">0.494</td><td>只有一個，不分用戶</td></tr>
 </table></div>
+<p class="small">經濟部公告寫的是民國年度：2025 年是 114 年度，2024 年是 113 年度，2023 年是 112 年度。</p>
 <p>2025 年開始分成兩個，看電費單上的「電價種類」或「用電種類」就知道用哪個。一般公司多半是 0.466。如果公司登記在自己家，電費單寫「表燈非營業」，就用 0.471。<a href="#source">[1]</a></p>
 <p>新聞還會寫 0.467 和 0.456，一個是台電整體的平均，一個是全國的初估，盤查時不要用這兩個。<a href="#source">[1]</a></p>
 <p>新年度的係數通常要等到隔年年中才公布。還沒公布就先用前一年的，並註明年度。環境部給政府機關的手冊也是這樣寫。<a href="#source">[2]</a></p>
@@ -79,12 +80,14 @@
 </ul>
 
 <h2>還有其他東西要算？</h2>
+<div class="box next">
 <p>客戶來要整年的數據，可以看這篇：<a href="carbon-data-request.html">客戶要我提供碳排放數據，小公司該怎麼做？</a>電、油、瓦斯都有完整算一次的例子。</p>
 <ul>
 <li><a href="fuel-receipt-carbon.html">公司車加油的碳排放怎麼算？</a></li>
 <li><a href="refrigerant-leak-carbon.html">冷氣的冷媒要不要算？沒有維修紀錄怎麼辦？</a></li>
 </ul>
 <p>不想自己查係數，可以用我做的<a href="./">碳溯</a>，每一筆都看得到算式和出處。單據只有幾張的話，Excel 就夠了。</p>
+</div>
 
 <h2 id="source">資料出處</h2>
 <ol class="small">

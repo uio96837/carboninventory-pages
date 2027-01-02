@@ -17,21 +17,23 @@ p{margin:0 0 16px}
 li{margin-bottom:6px}
 .lede{font-size:19px;color:var(--text-2)}
 .small{font-size:14.5px;color:var(--text-2)}
-.box{background:var(--next-bg);color:var(--next-text);border-radius:20px;padding:18px 20px;margin:22px 0}
-.box a{color:inherit}
+/* 白卡放公式和算例,淺綠(.next)只給「下一步」。 */
+.box{background:var(--card);border-radius:20px;padding:18px 20px;margin:22px 0}
+.box.next{background:var(--next-bg);color:var(--next-text)}
+.box.next a{color:inherit}
 .warn{background:var(--warn-bg);color:var(--warn-text)}
 .box>:last-child{margin-bottom:0}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0}
 .btn{background:var(--brand);color:var(--on-brand);padding:10px 24px;border-radius:25px;text-decoration:none;font-weight:600}
 .btn.alt{background:none;color:var(--brand);box-shadow:inset 0 0 0 1.5px var(--brand)}
 /* 首頁主視覺。照片已先調暗,疊色不能再淡,白字對比才夠。 */
-.hero{background:linear-gradient(rgb(20 61 51/.72),rgb(20 61 51/.5)),url(img/tea-2000.jpg) center/cover var(--brand-deep);color:#FFF;padding:72px 0 112px}
+.hero{background:linear-gradient(rgb(20 61 51/.72),rgb(20 61 51/.5)),url(img/tea-2000.jpg) center/cover var(--brand-deep);color:#FFF;padding:72px 0}
 .hero h1{margin-top:0}
 .hero .lede{color:#E0F0E8}
 .hero .actions{margin-bottom:0}
 .hero .btn{background:#FFF;color:#143D33}
 .hero a:focus-visible{outline-color:#FFF}
-.hero+.wrap>.demo{position:relative;margin-top:-64px}
+.hero+.wrap>.demo{margin-top:32px}
 .cards{display:grid;gap:12px;margin:0;padding:0;list-style:none}
 .cards li{margin:0}
 .cards a{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:60px;padding:14px 20px;background:var(--card);border-radius:20px;color:var(--text);text-decoration:none;line-height:1.55}
@@ -65,4 +67,4 @@ h2.step span{color:var(--brand);margin-right:12px}
 .pits p{margin-bottom:4px}
 .demo video{display:block;width:100%;height:auto;border-radius:20px;background:#1B5441}
 .demo .tall{display:none}
-@media (max-width:560px){.hero{background-image:linear-gradient(rgb(20 61 51/.72),rgb(20 61 51/.5)),url(img/tea-1000.jpg);padding:44px 0 100px}.demo .wide{display:none}.demo .tall{display:block;max-width:300px;margin:0 auto}.demo figcaption{text-align:center}}
+@media (max-width:560px){.hero{background-image:linear-gradient(rgb(20 61 51/.72),rgb(20 61 51/.5)),url(img/tea-1000.jpg);padding:44px 0}.demo .wide{display:none}.demo .tall{display:block;max-width:300px;margin:0 auto}.demo figcaption{text-align:center}}
